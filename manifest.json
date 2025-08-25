@@ -1,0 +1,13 @@
+{
+  "name": "Nationwide ATM Finder",
+  "short_name": "ATM Finder",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Find ATMs across the US, with fee-free options for Chime, CashApp, PayPal, and Apple Pay.",
+  "icons": [{
+    "src": "icon.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  }]
+}
